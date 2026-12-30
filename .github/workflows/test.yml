@@ -7,7 +7,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - run: ./tests/Smoke.ps1
+      - run: powershell.exe -NoProfile -NonInteractive -File ./tests/Smoke.ps1
         shell: powershell
-      - run: ./tests/Smoke.ps1
+      - run: pwsh -NoProfile -NonInteractive -File ./tests/Smoke.ps1
         shell: pwsh
