@@ -1,0 +1,13 @@
+name: Windows tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./tests/Smoke.ps1
+        shell: powershell
+      - run: ./tests/Smoke.ps1
+        shell: pwsh
